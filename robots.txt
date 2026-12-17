@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aisultanarkarbay-glitch.github.io/uige-zhol/sitemap.xml
